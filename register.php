@@ -94,8 +94,8 @@ try {
             <div class="form-container">
               <div class="success-message">
                 <div class="success-icon">✓</div>
-                <h2 class="section-title" style="font-size:2.5rem; color: var(--pubg-orange); text-shadow: 0 0 10px rgba(255, 107, 53, 0.5);">Registration Successful!</h2>
-                <p class="section-subtitle" style="color: var(--pubg-text);">Thank you for registering! You'll receive your merchandise info via email soon.</p>
+                <h2 class="section-title" style="font-size:2.5rem; color: var(--pure-white);">Registration Successful!</h2>
+                <p class="section-subtitle" style="color: var(--text-gray);">Thank you for registering! You'll receive your merchandise info via email soon.</p>
                 <a href="index.html" class="btn btn-secondary" style="width: 100%; display: flex; align-items: center; justify-content: center; gap: 8px;">
                     <span>←</span>
                     Back to Home

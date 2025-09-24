@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Drop In - PUBG UK Championship</title>
+    <title>Join - UK E-Sports Championship</title>
     <link
         href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
@@ -21,44 +21,43 @@
         <div class="container">
             <div class="form-container">
                 <div class="text-center mb-4">
-                    <h2 style="color: var(--pubg-orange);
+                    <h2 style="color: var(--pure-white);
                   margin-bottom: 1rem;
-                  font-family: 'Orbitron', monospace;
-                  text-shadow: 0 0 10px rgba(255, 107, 53, 0.5);
-                "><i class="fas fa-parachute-box"></i> JOIN THE BATTLE</h2>
-                    <p style="color: var(--pubg-text);">Fill in your details to unlock survivor benefits and exclusive gear</p>
+                  font-family: 'Inter', sans-serif;
+                "><i class="fas fa-gamepad"></i> JOIN THE CHAMPIONSHIP</h2>
+                    <p style="color: var(--text-gray);">Fill in your details to unlock player benefits and exclusive gear</p>
                 </div>
 
                 <!-- Registration form -->
                 <form action="register.php" method="POST" id="regForm" novalidate>
                     <div class="form-group">
-                        <label for="firstname" class="form-label"><i class="fas fa-user"></i> FIRST NAME</label>
+                        <label for="firstname" class="form-label"><i class="fas fa-user"></i> First Name</label>
                         <input type="text" id="firstname" name="firstname" class="form-control bg-white text-dark"
-                            placeholder="Enter your battle name">
+                            placeholder="Enter your first name">
                     </div>
 
                     <div class="form-group">
-                        <label for="surname" class="form-label"><i class="fas fa-user"></i> SURNAME</label>
+                        <label for="surname" class="form-label"><i class="fas fa-user"></i> Surname</label>
                         <input type="text" id="surname" name="surname" class="form-control bg-white text-dark"
-                            placeholder="Enter your squad name">
+                            placeholder="Enter your surname">
                     </div>
 
                     <div class="form-group">
-                        <label for="email" class="form-label"><i class="fas fa-envelope"></i> EMAIL ADDRESS</label>
+                        <label for="email" class="form-label"><i class="fas fa-envelope"></i> Email Address</label>
                         <input type="email" id="email" name="email" class="form-control bg-white text-dark"
                             placeholder="Enter your contact email">
                     </div>
 
                     <div class="form-group checkbox-group">
                         <input type="checkbox" id="terms" name="terms" value="1">
-                        <label for="terms" class="form-label" style="text-transform: none;">I accept the battle terms and survival conditions</label>
+                        <label for="terms" class="form-label" style="text-transform: none;">I accept the terms and conditions</label>
                     </div>
 
                     <div class="form-actions">
                         <button type="submit" class="btn btn-primary"
                             style="width: 100%; display: flex; align-items: center; justify-content: center; gap: 8px;">
-                            <i class="fas fa-parachute-box"></i>
-                            DROP INTO BATTLE
+                            <i class="fas fa-gamepad"></i>
+                            JOIN CHAMPIONSHIP
                         </button>
                     </div>
                 </form>
@@ -68,36 +67,36 @@
                 </div>
 
                 <div>
-                    <p style="text-align: center; margin-bottom: 1rem; color: var(--pubg-text);">
-                        Already have command access?
+                    <p style="text-align: center; margin-bottom: 1rem; color: var(--text-gray);">
+                        Already have admin access?
                     </p>
                     <a href="admin_login.html" class="btn btn-secondary"
                         style="width: 100%; display: flex; align-items: center; justify-content: center; gap: 8px;">
                         <i class="fas fa-shield-alt"></i>
-                        ACCESS COMMAND CENTER
+                        ACCESS ADMIN PANEL
                     </a>
                 </div>
 
                 <div style="margin-top: 2rem;">
-                    <h3 style="color: var(--pubg-orange); margin: 1rem 0; text-align: center; text-shadow: 0 0 5px rgba(255, 107, 53, 0.5);">
-                        SURVIVOR BENEFITS
+                    <h3 style="color: var(--pure-white); margin: 1rem 0; text-align: center;">
+                        PLAYER BENEFITS
                     </h3>
                     <div class="benefits-grid">
                         <div class="benefit-item">
                             <i class="fas fa-trophy"></i>
-                            <span>Battle Dashboard</span>
+                            <span>Player Dashboard</span>
                         </div>
                         <div class="benefit-item">
-                            <i class="fas fa-crosshairs"></i>
-                            <span>Combat Tracking</span>
+                            <i class="fas fa-chart-line"></i>
+                            <span>Performance Tracking</span>
                         </div>
                         <div class="benefit-item">
                             <i class="fas fa-users"></i>
-                            <span>Squad Management</span>
+                            <span>Team Management</span>
                         </div>
                         <div class="benefit-item">
                             <i class="fas fa-gift"></i>
-                            <span>Exclusive Battle Gear</span>
+                            <span>Exclusive Gaming Gear</span>
                         </div>
                     </div>
                 </div>

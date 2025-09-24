@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Command Center - PUBG UK Championship</title>
+  <title>Admin Panel - UK E-Sports Championship</title>
   <link
     href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
     rel="stylesheet" />
@@ -22,26 +22,26 @@
       <div class="login-container">
         <div class="form-container">
           <div class="text-center mb-4">
-            <h1 style="color: var(--pubg-orange); text-shadow: 0 0 10px rgba(255, 107, 53, 0.5);"><i class="fas fa-shield-alt"></i> COMMAND CENTER</h1>
-            <p style="color: var(--pubg-text);">Access the tactical command center of PUBG UK Championship</p>
+            <h1 style="color: var(--pure-white);"><i class="fas fa-shield-alt"></i> ADMIN PANEL</h1>
+            <p style="color: var(--text-gray);">Access the administration panel of UK E-Sports Championship</p>
           </div>
 
           <form action="login.php" method="POST" novalidate>
             <div class="form-group">
               <label for="username" class="form-label">
-                <i class="fas fa-user"></i> COMMANDER ID
+                <i class="fas fa-user"></i> USERNAME
               </label>
               <input required class="form-control bg-white text-dark" type="text" name="username" id="username"
-                value="admin" placeholder="Enter commander ID" />
+                value="admin" placeholder="Enter username" />
             </div>
 
             <div class="form-group">
               <label for="password" class="form-label">
-                <i class="fas fa-lock"></i> ACCESS CODE
+                <i class="fas fa-lock"></i> PASSWORD
               </label>
               <div class="password-input-container">
                 <input required class="form-control bg-white text-dark" type="password" name="password" id="password"
-                  value="password123" placeholder="Enter access code" />
+                  value="password123" placeholder="Enter password" />
                 <button type="button" class="password-toggle" id="passwordToggle">
                   <i class="fas fa-eye"></i>
                 </button>
@@ -56,14 +56,14 @@
                   gap: 8px;
                 ">
               <i class="fas fa-sign-in-alt"></i>
-              ACCESS COMMAND CENTER
+              LOGIN TO ADMIN PANEL
             </button>
           </form>
 
           <div class="demo-credentials mt-4 text-center">
-            <small style="color: var(--pubg-text);">
+            <small style="color: var(--text-gray);">
               <i class="fas fa-info-circle"></i> Demo credentials are pre-filled<br />
-              Commander ID: admin | Access Code: password123
+              Username: admin | Password: password123
             </small>
           </div>
         </div>
@@ -93,7 +93,7 @@
 
       if (!username.value.trim() || !password.value.trim()) {
         e.preventDefault();
-        alert("Please complete all command fields");
+        alert("Please complete all fields");
         return;
       }
     });

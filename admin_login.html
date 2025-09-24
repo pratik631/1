@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Command Center - PUBG UK Championship</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="style/style.css" rel="stylesheet" />
+
+</head>
+
+<body>
+  <div id="nav-placeholder"></div>
+
+  <script src="nav.js"></script>
+  <section class="section">
+    <div class="container">
+      <div class="login-container">
+        <div class="form-container">
+          <div class="text-center mb-4">
+            <h1><i class="fas fa-shield-alt"></i> COMMAND CENTER</h1>
+            <p>Access the tactical command center of PUBG UK Championship</p>
+          </div>
+
+          <form action="login.php" method="POST" novalidate>
+            <div class="form-group">
+              <label for="username" class="form-label">
+                <i class="fas fa-user"></i> COMMANDER ID
+              </label>
+              <input required class="form-control bg-white text-dark" type="text" name="username" id="username"
+                value="admin" placeholder="Enter commander ID" />
+            </div>
+
+            <div class="form-group">
+              <label for="password" class="form-label">
+                <i class="fas fa-lock"></i> ACCESS CODE
+              </label>
+              <div class="password-input-container">
+                <input required class="form-control bg-white text-dark" type="password" name="password" id="password"
+                  value="password123" placeholder="Enter access code" />
+                <button type="button" class="password-toggle" id="passwordToggle">
+                  <i class="fas fa-eye"></i>
+                </button>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="
+                  width: 100%;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  gap: 8px;
+                ">
+              <i class="fas fa-sign-in-alt"></i>
+              ACCESS COMMAND CENTER
+            </button>
+          </form>
+
+          <div class="demo-credentials mt-4 text-center">
+            <small>
+              <i class="fas fa-info-circle"></i> Demo credentials are pre-filled<br />
+              Commander ID: admin | Access Code: password123
+            </small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // Toggle password visibility
+    document
+      .getElementById("passwordToggle")
+      .addEventListener("click", function () {
+        const passwordInput = document.getElementById("password");
+        if (passwordInput.type === "password") {
+          passwordInput.type = "text";
+          this.innerHTML = '<i class="fas fa-eye-slash"></i>';
+        } else {
+          passwordInput.type = "password";
+          this.innerHTML = '<i class="fas fa-eye"></i>';
+        }
+      });
+
+    // Form validation
+    document.querySelector("form").addEventListener("submit", function (e) {
+      const username = document.getElementById("username");
+      const password = document.getElementById("password");
+
+      if (!username.value.trim() || !password.value.trim()) {
+        e.preventDefault();
+        alert("Please complete all command fields");
+        return;
+      }
+    });
+  </script>
+</body>
+
+</html>

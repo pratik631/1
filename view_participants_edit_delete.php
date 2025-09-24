@@ -27,7 +27,7 @@ include 'admin_sidebar.php';
         </div>
 
         <div class="d-flex justify-content-between align-items-center mb-4">
-            <h2 class="mb-0">All Participants</h2>
+            <h2 class="mb-0"><i class="fas fa-users"></i> All Participants</h2>
         </div>
 
         <?php
@@ -43,7 +43,7 @@ try {
         echo "<div class='alert alert-info'>No participants found.</div>";
     } else {
         echo '<div class="table-responsive" style="max-height: 70vh;">';
-        echo '<table class="table table-striped table-success table-sm table-bordered border-dark table-hover ">';
+        echo '<table class="table table-striped table-sm table-bordered table-hover">';
         echo '<thead class="table-dark sticky-header">';
         echo '<tr><th>ID</th><th>Name</th><th>Email</th><th>Team</th><th>Kills</th><th>Deaths</th><th>Actions</th></tr>';
         echo '</thead><tbody>';
@@ -56,10 +56,10 @@ try {
             echo '<td>' . htmlspecialchars($r['kills']) . '</td>';
             echo '<td>' . htmlspecialchars($r['deaths']) . '</td>';
             echo '<td style="display:flex;padding: 0rem; ">
-                    <a href="edit_participant_form.php?id=' . htmlspecialchars($r['id']) . '"  style="background: var(--gray); color: var(--neon-green); border-radius: 5px; border-color:transparent; padding: 0.3rem 0.5rem; margin:12px">
+                    <a href="edit_participant_form.php?id=' . htmlspecialchars($r['id']) . '"  style="background: var(--pubg-gray); color: var(--pubg-green); border-radius: 5px; border-color:transparent; padding: 0.3rem 0.5rem; margin:12px; text-decoration: none;">
                         <i class="fas fa-edit"></i>
                     </a>
-                    <a href="delete_confirmation.php?id=' . htmlspecialchars($r['id']) . '" style="background: var(--gray); color: var(--secondary); border-radius: 5px; border-color:transparent; padding: 0.3rem 0.5rem; margin:12px">
+                    <a href="delete_confirmation.php?id=' . htmlspecialchars($r['id']) . '" style="background: var(--pubg-gray); color: var(--pubg-yellow); border-radius: 5px; border-color:transparent; padding: 0.3rem 0.5rem; margin:12px; text-decoration: none;">
                         <i class="fas fa-trash"></i>
                     </a>
                   </td>';

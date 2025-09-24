@@ -23,7 +23,7 @@ include 'admin_sidebar.php';
 <main class="main-content">
 
   <div class="header">
-    <h1>Search Participants or Teams</h1>
+    <h1><i class="fas fa-search"></i> Search Participants or Teams</h1>
   </div>
 
 
@@ -32,7 +32,7 @@ include 'admin_sidebar.php';
   <div class="grid grid-2">
     <div class="card">
       <div class="card-header">
-        <h2>Participant Search</h2>
+        <h2><i class="fas fa-user-search"></i> Participant Search</h2>
       </div>
       <div class="card-body">
         <form action="search_result.php" method="POST">
@@ -50,7 +50,7 @@ include 'admin_sidebar.php';
 
     <div class="card">
       <div class="card-header">
-        <h2>Team Search</h2>
+        <h2><i class="fas fa-users"></i> Team Search</h2>
       </div>
       <div class="card-body">
         <form action="search_result.php" method="POST">
@@ -68,12 +68,12 @@ include 'admin_sidebar.php';
 
   <div class="card mt-4">
     <div class="card-header">
-      <h2>Search Tips</h2>
+      <h2><i class="fas fa-info-circle"></i> Search Tips</h2>
     </div>
     <div class="card-body">
       <div class="grid grid-2">
         <div>
-          <h3 style="color: var(--primary);"><i class="fas fa-lightbulb me-2"></i>Participant Search</h3>
+          <h3 style="color: var(--pubg-orange);"><i class="fas fa-lightbulb me-2"></i>Participant Search</h3>
           <ul class="text-muted">
             <li>Search by first name, last name, or email address</li>
             <li>Partial matches will be returned</li>
@@ -81,7 +81,7 @@ include 'admin_sidebar.php';
           </ul>
         </div>
         <div>
-          <h3 style="color: var(--primary);"><i class="fas fa-lightbulb me-2"></i>Team Search</h3>
+          <h3 style="color: var(--pubg-orange);"><i class="fas fa-lightbulb me-2"></i>Team Search</h3>
           <ul class="text-muted">
             <li>Search by exact or partial team name</li>
             <li>View team members and statistics</li>

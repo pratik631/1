@@ -10,7 +10,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     <head>
       <meta charset="UTF-8" />
       <title>Login Error</title>
-      <link rel="stylesheet" href="style.css" />
+      <link rel="stylesheet" href="style/style.css" />
     </head>
     <body>
       <div class="card" style="max-width:600px; margin: 2rem auto;">
@@ -47,7 +47,7 @@ if (count($errors) > 0) {
     <head>
       <meta charset="UTF-8" />
       <title>Login Errors</title>
-      <link rel="stylesheet" href="style.css" />
+      <link rel="stylesheet" href="style/style.css" />
     </head>
     <body>
       <div class="card" style="max-width:600px; margin: 2rem auto;">
@@ -92,7 +92,7 @@ try {
         <head>
           <meta charset="UTF-8" />
           <title>Login Failed</title>
-          <link rel="stylesheet" href="style.css" />
+          <link rel="stylesheet" href="style/style.css" />
         </head>
         <body>
           <div class="card" style="max-width:600px; margin: 2rem auto;">
@@ -118,7 +118,7 @@ try {
     <head>
       <meta charset="UTF-8" />
       <title>Database Error</title>
-      <link rel="stylesheet" href="style.css" />
+      <link rel="stylesheet" href="style/style.css" />
     </head>
     <body>
       <div class="card" style="max-width:600px; margin: 2rem auto;">

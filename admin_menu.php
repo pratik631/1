@@ -62,6 +62,7 @@ try {
     <meta charset="UTF-8">
     <title>Dashboard Overview</title>
     <link href="style/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
@@ -72,7 +73,7 @@ try {
 
 <main class="main-content">
     <div class="header">
-        <h1>Dashboard Overview</h1>
+        <h1><i class="fas fa-tachometer-alt"></i> Dashboard Overview</h1>
     </div>
 
     <div class="grid grid-3">
@@ -105,7 +106,7 @@ try {
     <div class="grid grid-2">
         <div class="card">
             <div class="card-header">
-                <h2>Participant Management</h2>
+                <h2><i class="fas fa-users"></i> Participant Management</h2>
             </div>
             <div class="card-body">
                 <a href="view_participants_edit_delete.php" class="btn btn-primary mb-3 w-100 justify-content-center">View All Participants</a>
@@ -115,7 +116,7 @@ try {
 
         <div class="card">
             <div class="card-header">
-                <h2>Search &amp; Analytics</h2>
+                <h2><i class="fas fa-search"></i> Search & Analytics</h2>
             </div>
             <div class="card-body">
                 <a href="search_form.php" class="btn btn-secondary mb-3 w-100 justify-content-center">Search Participants &amp; Teams</a>
